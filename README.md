@@ -332,7 +332,8 @@ REACT_APP_BACKEND_URL=https://mlinventra.onrender.com
 
 ## 👨‍💻 Developed By
 
-- K Gopika Saranya                (kotakalagopika@gmail.com)
+- K Venkata Pranavi              (venkatapranavik@gmail.com)
+
 
 
 
